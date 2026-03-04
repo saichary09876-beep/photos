@@ -1,0 +1,5 @@
+{
+  "name": "Sphere Image Grid",
+  "description": "An interactive 3D image sphere component using Fibonacci sphere distribution.",
+  "requestFramePermissions": []
+}
